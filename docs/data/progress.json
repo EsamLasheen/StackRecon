@@ -1,13 +1,13 @@
 {
   "status": "scanning",
-  "phase": "nuclei_vuln",
-  "phase_label": "Vulnerability scan — 43,357 responding hosts",
-  "phase_number": 3,
+  "phase": "starting",
+  "phase_label": "Scan initializing...",
+  "phase_number": 0,
   "total_phases": 4,
-  "started_at": "2026-12-07T11:28:05.895090Z",
-  "programs_loaded": 804,
-  "hostnames_total": 505776,
-  "detections_so_far": 39106,
-  "vuln_findings": 0,
-  "updated_at": "2026-12-07T14:38:04.010655Z"
+  "started_at": "2026-12-14T17:16:43.725446Z",
+  "updated_at": "2026-12-14T17:16:43.725446Z",
+  "programs_loaded": 0,
+  "hostnames_total": 0,
+  "detections_so_far": 0,
+  "vuln_findings": 0
 }
