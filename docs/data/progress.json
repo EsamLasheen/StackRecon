@@ -1,13 +1,13 @@
 {
   "status": "scanning",
-  "phase": "starting",
-  "phase_label": "Scan initializing...",
-  "phase_number": 0,
+  "phase": "httpx",
+  "phase_label": "Tech detection — probing 505,776 subdomains",
+  "phase_number": 2,
   "total_phases": 4,
-  "started_at": "2026-12-14T17:16:43.725446Z",
-  "updated_at": "2026-12-14T17:16:43.725446Z",
-  "programs_loaded": 0,
-  "hostnames_total": 0,
+  "started_at": "2026-12-14T17:16:45.598603Z",
+  "programs_loaded": 804,
+  "hostnames_total": 505776,
   "detections_so_far": 0,
-  "vuln_findings": 0
+  "vuln_findings": 0,
+  "updated_at": "2026-12-14T17:16:45.933227Z"
 }
